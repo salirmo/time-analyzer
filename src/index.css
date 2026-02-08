@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Add custom font utility if needed, though usually standard in v4 */
+  .font-vazir {
+    font-family: "Vazirmatn", sans-serif;
+  }
+}
